@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#fff8ed">
+<meta name="description" content="PIXEL RUSH : un jeu de réflexe ultra rapide. Fais le meilleur score et défie tes amis.">
+<title>PIXEL RUSH — Un tap. Un défi.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="glow glow-a"></div><div class="glow glow-b"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">P</span> PIXEL<span class="brand-light">RUSH</span></a><span class="top-tag">LE DÉFI DU MOMENT</span></header>
+<main class="home-screen" id="home"><div class="home-content"><div class="home-mark"><span class="brand-icon">P</span> PIXEL<span>RUSH</span></div><div class="home-eyebrow"><span class="live-dot"></span> LE DÉFI EST LANCÉ</div><h1>PRÊT À<br><span>RÉAGIR ?</span></h1><p class="home-lead">Un doigt. Des réflexes. Un seul objectif : battre ton record.</p><button class="home-play" id="home-play" type="button">JOUER <span>↗</span></button><div class="home-extras"><button class="extra-button" type="button" aria-label="Bientôt disponible">?</button><button class="extra-button" type="button" aria-label="Bientôt disponible">?</button><button class="extra-button" type="button" aria-label="Bientôt disponible">?</button></div><p class="home-footnote">PIXEL RUSH · FAIT POUR LES DÉFIS ENTRE AMIS</p></div></main><main class="shell game-screen" aria-label="Jeu">
+<section class="intro">
+  <div class="eyebrow"><span class="live-dot"></span> TESTE TES RÉFLEXES</div>
+  <h1>Un tap.<br><span>Un timing parfait.</span></h1>
+  <p class="lead">Arrête le curseur dans la zone. Plus tu avances, plus ça devient rapide. Jusqu'où iras-tu ?</p>
+</section>
+<section class="game-card" aria-label="Jeu Pixel Rush">
+  <div class="score-row">
+    <div><span class="stat-label">SCORE</span><strong id="score">0</strong></div>
+    <div class="center-stat"><span class="stat-label">NIVEAU</span><strong id="level">1</strong></div>
+    <div class="right-stat"><span class="stat-label">RECORD</span><strong id="best">0</strong></div>
+  </div>
+  <div class="lives" id="lives" aria-label="3 vies"><i></i><i></i><i></i></div>
+  <div class="arena-wrap">
+    <canvas id="arena" width="640" height="180" aria-label="Curseur à arrêter dans la zone lumineuse"></canvas>
+    <div class="arena-hint" id="hint">APPUIE POUR COMMENCER</div>
+  </div>
+  <div class="feedback" id="feedback">Prêt à relever le défi ?</div>
+  <button class="play-button" id="play" type="button">JOUER <span>↗</span></button>
+  <p class="microcopy">Tape n'importe où dans la zone de jeu pour arrêter le curseur.</p>
+</section>
+<section class="share-panel" id="share-panel" hidden>
+  <div><span class="share-kicker">TON SCORE MÉRITE D'ÊTRE VU</span><h2>Tu peux faire mieux ?</h2><p>Partage ton résultat et défie tes amis sur TikTok.</p></div>
+  <button class="share-button" id="share" type="button">PARTAGER MON SCORE <span>↗</span></button>
+</section>
+<footer><span>PIXEL RUSH</span><span>FAIT POUR LES DÉFIS ENTRE AMIS</span></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

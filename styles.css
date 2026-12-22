@@ -14,3 +14,24 @@ body.game-active .home-screen{opacity:0;visibility:hidden;pointer-events:none;tr
 html,body{touch-action:manipulation}button,.arena-wrap{touch-action:manipulation;-webkit-tap-highlight-color:transparent}body{-webkit-user-select:none;user-select:none}
 @media(max-width:520px){.home-screen{min-height:calc(100svh - 62px);padding-top:22px}.home-mark{margin-bottom:38px}.home-screen h1{letter-spacing:-3px}.home-lead{font-size:13px}.home-footnote{margin-top:42px}.game-screen{top:62px}}
 @media(prefers-reduced-motion:reduce){.home-screen,.game-screen{transition:none!important}}
+
+
+/* Correctifs Pixel Rush : halo d'erreur visible et prévention du zoom tactile */
+.arena-wrap.hit-flash{
+  animation:pixel-rush-red-glow .52s ease-out;
+  overflow:visible;
+  position:relative;
+  z-index:1;
+}
+@keyframes pixel-rush-red-glow{
+  0%,100%{border-color:#eee4d5;box-shadow:0 0 0 0 rgba(255,45,45,0);filter:none}
+  12%{border-color:#ff3030;box-shadow:0 0 0 3px rgba(255,48,48,.25),0 0 24px 8px rgba(255,48,48,.65),inset 0 0 0 3px rgba(255,48,48,.35);filter:drop-shadow(0 0 10px rgba(255,40,40,.8))}
+  48%{border-color:#ff7777;box-shadow:0 0 0 2px rgba(255,48,48,.16),0 0 15px 4px rgba(255,48,48,.35);filter:drop-shadow(0 0 5px rgba(255,40,40,.45))}
+}
+html,body{touch-action:pan-y}
+button,.arena-wrap{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(max-width:520px){
+  .game-screen{width:min(620px,calc(100% - 24px))}
+  .arena-wrap{overflow:hidden}
+  .arena-wrap.hit-flash{overflow:visible}
+}

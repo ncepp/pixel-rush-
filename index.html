@@ -15,14 +15,14 @@
 <body>
 <div class="glow glow-a"></div><div class="glow glow-b"></div>
 <header class="topbar"><a class="brand" href="#"><span class="brand-icon">P</span> PIXEL<span class="brand-light">RUSH</span></a><span class="top-tag">LE DÉFI DU MOMENT</span></header>
-<main class="home-screen" id="home"><div class="home-content"><div class="home-mark"><span class="brand-icon">P</span> PIXEL<span>RUSH</span></div><div class="home-eyebrow"><span class="live-dot"></span> LE DÉFI EST LANCÉ</div><h1>PRÊT À<br><span>RÉAGIR ?</span></h1><p class="home-lead">Un doigt. Des réflexes. Un seul objectif : battre ton record.</p><button class="home-play" id="home-play" type="button">JOUER <span>↗</span></button><div class="home-extras"><button class="extra-button" type="button" aria-label="Bientôt disponible">?</button><button class="extra-button" type="button" aria-label="Bientôt disponible">?</button><button class="extra-button" type="button" aria-label="Bientôt disponible">?</button></div><p class="home-footnote">PIXEL RUSH · FAIT POUR LES DÉFIS ENTRE AMIS</p></div></main><main class="shell game-screen" aria-label="Jeu">
+<main class="home-screen" id="home"><div class="home-content"><div class="home-mark"><span class="brand-icon">P</span> PIXEL<span>RUSH</span></div><div class="home-eyebrow"><span class="live-dot"></span> LE DÉFI EST LANCÉ</div><h1>PRÊT À<br><span>RÉAGIR ?</span></h1><p class="home-lead">Un doigt. Des réflexes. Un seul objectif : battre ton record.</p><button class="home-play" id="home-play" type="button">JOUER <span>↗</span></button><div class="mode-heading">CHOISIS TON DÉFI</div><div class="mode-picker" role="group" aria-label="Mode de jeu"><button class="mode-option selected" data-mode="classic" type="button"><strong>CLASSIQUE</strong><small>3 vies · équilibre parfait</small></button><button class="mode-option" data-mode="rush" type="button"><strong>RUSH</strong><small>1 vie · vitesse extrême</small></button><button class="mode-option" data-mode="endless" type="button"><strong>ENDURANCE</strong><small>5 vies · tiens le plus longtemps</small></button></div><div class="home-tools"><span id="home-record">RECORD : 0</span><button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="true">SON : ON</button></div><div class="daily-mission" id="daily-mission"><span>OBJECTIF DU JOUR</span><strong>Atteins 500 points en une partie</strong><small>Un nouveau défi chaque jour.</small></div><p class="home-footnote">PIXEL RUSH · FAIT POUR LES DÉFIS ENTRE AMIS</p></div></main><main class="shell game-screen" aria-label="Jeu">
 <section class="intro">
   <div class="eyebrow"><span class="live-dot"></span> TESTE TES RÉFLEXES</div>
   <h1>Un tap.<br><span>Un timing parfait.</span></h1>
   <p class="lead">Arrête le curseur dans la zone. Plus tu avances, plus ça devient rapide. Jusqu'où iras-tu ?</p>
 </section>
 <section class="game-card" aria-label="Jeu Pixel Rush">
-  <div class="score-row">
+  <div class="mode-ribbon" id="mode-ribbon">MODE CLASSIQUE <span id="combo">COMBO ×1</span></div><div class="score-row">
     <div><span class="stat-label">SCORE</span><strong id="score">0</strong></div>
     <div class="center-stat"><span class="stat-label">NIVEAU</span><strong id="level">1</strong></div>
     <div class="right-stat"><span class="stat-label">RECORD</span><strong id="best">0</strong></div>
@@ -32,13 +32,12 @@
     <canvas id="arena" width="640" height="180" aria-label="Curseur à arrêter dans la zone lumineuse"></canvas>
     <div class="arena-hint" id="hint">APPUIE POUR COMMENCER</div>
   </div>
-  <div class="feedback" id="feedback">Prêt à relever le défi ?</div>
+  <div class="feedback" id="feedback">Prêt à relever le défi ?</div><div class="run-stats"><span>MEILLEURE SÉRIE <strong id="best-combo">0</strong></span><span>PRÉCISIONS <strong id="perfect-count">0</strong></span></div>
   <button class="play-button" id="play" type="button">JOUER <span>↗</span></button>
   <p class="microcopy">Tape n'importe où dans la zone de jeu pour arrêter le curseur.</p>
 </section>
 <section class="share-panel" id="share-panel" hidden>
-  <div><span class="share-kicker">TON SCORE MÉRITE D'ÊTRE VU</span><h2>Tu peux faire mieux ?</h2><p>Partage ton résultat et défie tes amis sur TikTok.</p></div>
-  <button class="share-button" id="share" type="button">PARTAGER MON SCORE <span>↗</span></button>
+  <div><span class="share-kicker">RÉSULTAT DE LA PARTIE</span><h2 id="result-title">Tu peux faire mieux ?</h2><p id="result-detail">Partage ton résultat et défie tes amis.</p><div class="achievement" id="achievement"></div></div><button class="share-button" id="share" type="button">PARTAGER MON SCORE <span>↗</span></button>
 </section>
 <footer><span>PIXEL RUSH</span><span>FAIT POUR LES DÉFIS ENTRE AMIS</span></footer>
 </main>

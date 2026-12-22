@@ -67,3 +67,85 @@ body.combo-burst .game-card{animation:combo-pop .42s cubic-bezier(.2,.8,.2,1)}
 @keyframes combo-pop{0%{transform:scale(1)}38%{transform:scale(1.018)}100%{transform:scale(1)}}
 @media(max-width:390px){.mode-ribbon{font-size:8px}.back-home{padding:6px 7px;font-size:8px}.ribbon-actions{gap:5px}}
 @media(prefers-reduced-motion:reduce){body.combo-burst::after,body.combo-burst .game-card{animation:none!important}}
+
+
+/* Vue sans défilement : menu et partie tiennent dans l'écran */
+[hidden]{display:none!important}
+@media(max-width:600px){
+  html,body{height:100%;min-height:100%;overflow:hidden}
+  .topbar{height:50px;padding:0 14px}
+  .brand{font-size:13px}
+  .brand-icon{width:26px;height:26px;border-radius:8px}
+  .top-tag{font-size:7px;padding:6px 8px}
+  .home-screen{height:calc(100svh - 50px);min-height:0;padding:7px 14px 9px;overflow:hidden}
+  .home-content{width:min(440px,100%);max-height:100%;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:0}
+  .home-mark{font-size:13px;margin:0 0 12px}
+  .home-mark .brand-icon{width:25px;height:25px}
+  .home-eyebrow{font-size:8px}
+  .home-screen h1{font-size:clamp(43px,11vw,60px);line-height:.9;letter-spacing:-2.5px;margin:10px 0 8px}
+  .home-lead{font-size:11px;line-height:1.4;margin:0 auto 12px;max-width:290px}
+  .home-play{width:100%;max-width:320px;align-self:center;padding:13px 18px;border-radius:13px;font-size:12px}
+  .mode-heading{margin:13px 0 7px;font-size:8px}
+  .mode-picker{gap:6px}
+  .mode-option{padding:8px 6px;border-radius:10px}
+  .mode-option strong{font-size:8px}
+  .mode-option small{font-size:7px;line-height:1.2;margin-top:3px}
+  .home-tools{margin-top:9px;gap:10px;font-size:8px}
+  .sound-toggle{padding:5px 8px;font-size:8px}
+  .daily-mission{margin:10px auto 0;padding:8px 11px;width:100%;max-width:320px;border-radius:10px}
+  .daily-mission span{font-size:7px}
+  .daily-mission strong{font-size:10px;margin:3px 0 1px}
+  .daily-mission small{font-size:8px}
+  .home-footnote{font-size:7px;margin:10px 0 0;letter-spacing:.6px}
+  .game-screen{top:50px;width:calc(100% - 22px);height:calc(100svh - 50px);min-height:0;padding:7px 0 8px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:8px}
+  .game-screen .intro{display:none}
+  .game-card{padding:11px 11px 10px;border-radius:17px;flex:0 0 auto}
+  .mode-ribbon{font-size:8px;margin-bottom:7px}
+  .back-home{font-size:8px;padding:5px 7px}
+  .score-row strong{font-size:21px}
+  .stat-label{font-size:8px}
+  .lives{margin:7px 0 10px;gap:6px}
+  .lives i{width:18px;height:7px}
+  .arena-wrap canvas{min-height:0;height:auto;aspect-ratio:640/150}
+  .arena-hint{font-size:8px}
+  .feedback{font-size:11px;min-height:18px;margin:8px 0 6px}
+  .run-stats{font-size:8px;margin:0 0 8px}
+  .play-button{padding:12px 15px;font-size:11px;border-radius:11px}
+  .microcopy{font-size:7px;margin:8px 0 0;letter-spacing:0}
+  .share-panel{gap:8px;padding:9px 2px;margin:0;align-items:center;flex-direction:row}
+  .share-panel h2{font-size:13px;margin:2px 0}
+  .share-panel p{font-size:9px}
+  .share-kicker{font-size:7px}
+  .achievement{font-size:8px;margin-top:3px}
+  .share-button{width:auto;min-width:120px;padding:10px 8px;font-size:8px;flex:0 0 42%}
+  .game-screen footer{display:none}
+}
+@media(max-width:380px){
+  .home-screen{padding-left:10px;padding-right:10px}
+  .home-mark{margin-bottom:8px}
+  .home-screen h1{font-size:43px;margin:7px 0}
+  .home-lead{font-size:10px;margin-bottom:9px}
+  .mode-option{padding:7px 4px}
+  .mode-option strong{font-size:7px}
+  .mode-option small{font-size:6px}
+  .daily-mission{margin-top:8px;padding:7px 9px}
+  .game-screen{width:calc(100% - 16px);gap:6px}
+  .game-card{padding:9px 9px 8px}
+  .score-row strong{font-size:19px}
+  .share-button{min-width:108px;font-size:7px}
+}
+@media(max-height:740px) and (max-width:600px){
+  .home-mark{margin-bottom:7px}
+  .home-screen h1{font-size:42px;margin:6px 0}
+  .home-lead{margin-bottom:8px}
+  .mode-heading{margin-top:9px}
+  .daily-mission{margin-top:7px}
+  .home-footnote{margin-top:7px}
+  .game-screen{gap:5px;padding-top:4px;padding-bottom:4px}
+  .game-card{padding:8px}
+  .lives{margin:5px 0 7px}
+  .feedback{margin:5px 0 3px}
+  .run-stats{margin-bottom:5px}
+  .microcopy{margin-top:5px}
+  .share-panel{padding:6px 2px}
+}

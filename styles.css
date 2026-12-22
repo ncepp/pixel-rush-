@@ -54,3 +54,16 @@ button,.arena-wrap{touch-action:manipulation;-webkit-tap-highlight-color:transpa
 .run-stats strong{color:#252b45;margin-left:4px}
 .achievement{margin-top:8px;font-size:10px;font-weight:800;color:#668d35;line-height:1.6}
 @media(max-width:390px){.mode-picker{gap:5px}.mode-option{padding:10px 6px}.mode-option strong{font-size:9px}.mode-option small{font-size:8px}.home-screen h1{font-size:56px}}
+
+
+/* Menu accessible pendant la partie + paliers de combo spectaculaires */
+.ribbon-actions{display:flex;align-items:center;gap:7px}
+.back-home{border:1px solid #e8ddcb;border-radius:99px;background:#fffefa;color:#555d76;padding:6px 9px;font:700 9px "DM Mono",monospace;letter-spacing:.5px;cursor:pointer;white-space:nowrap}
+.back-home:active{transform:translateY(1px)}
+body[data-combo-tier] .game-card{border-color:var(--combo-color);box-shadow:0 8px 0 color-mix(in srgb,var(--combo-color) 45%,#e9ddca),0 22px 55px #6f5c3a18}
+body.combo-burst::after{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(circle at 50% 48%,color-mix(in srgb,var(--combo-color) 34%,transparent),transparent 58%);animation:combo-flash .82s ease-out}
+body.combo-burst .game-card{animation:combo-pop .42s cubic-bezier(.2,.8,.2,1)}
+@keyframes combo-flash{0%{opacity:0}18%{opacity:1}100%{opacity:0}}
+@keyframes combo-pop{0%{transform:scale(1)}38%{transform:scale(1.018)}100%{transform:scale(1)}}
+@media(max-width:390px){.mode-ribbon{font-size:8px}.back-home{padding:6px 7px;font-size:8px}.ribbon-actions{gap:5px}}
+@media(prefers-reduced-motion:reduce){body.combo-burst::after,body.combo-burst .game-card{animation:none!important}}

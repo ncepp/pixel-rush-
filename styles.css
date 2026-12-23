@@ -162,3 +162,33 @@ body.combo-burst .game-card{animation:combo-pop .42s cubic-bezier(.2,.8,.2,1)}
   .game-screen{width:calc(100% - 6px)}
   .game-card{padding-left:5px;padding-right:5px}
 }
+
+
+/* Pages d'information et conformité */
+.info-body{height:auto!important;min-height:100svh!important;overflow-x:hidden!important;overflow-y:auto!important;user-select:text;-webkit-user-select:text}
+.info-page{position:relative;z-index:1;width:min(760px,calc(100% - 36px));margin:0 auto;padding:54px 0 42px}
+.info-page h1{font-size:clamp(36px,7vw,54px);line-height:1.08;letter-spacing:-2px;margin:14px 0 18px}
+.info-page h1 span{color:#718fd6}
+.info-lead{font-size:16px;line-height:1.8;color:#555d76;max-width:680px}
+.info-updated{font:10px "DM Mono",monospace;color:#9292a2;letter-spacing:.5px}
+.info-section{margin:28px 0;padding:0 0 23px;border-bottom:1px solid #eadfce}
+.info-section h2{font-size:19px;letter-spacing:-.4px;margin:0 0 10px}
+.info-section p,.info-section li{font-size:14px;line-height:1.8;color:#555d76}
+.info-section ul,.info-section ol{padding-left:22px}
+.info-section a{color:#5876bd;text-decoration:underline;text-underline-offset:3px}
+.info-note{font-size:12px;line-height:1.7;color:#777b91;background:#fffefa;border:1px solid #eadfce;border-radius:13px;padding:14px}
+.info-cta{display:inline-block;margin-top:12px;padding:15px 20px;border-radius:13px;background:#b9ed65;color:#28331c;text-decoration:none;font-size:12px;font-weight:900;letter-spacing:1px;box-shadow:0 4px 0 #86b744}
+.legal-warning{padding:15px 17px;border:1px solid #e6b96d;background:#fff5df;border-radius:14px;color:#6b4c16}
+.legal-warning strong{font:700 10px "DM Mono",monospace;letter-spacing:1px}
+.legal-warning p{font-size:12px;line-height:1.6;margin:7px 0 0}
+.info-footer{position:relative;z-index:1;width:min(760px,calc(100% - 36px));margin:0 auto;padding:20px 0 28px;border-top:1px solid #eadfce;display:flex;justify-content:space-between;align-items:center;gap:14px;font:9px "DM Mono",monospace;color:#9292a2}
+.info-footer nav{display:flex;flex-wrap:wrap;gap:14px}
+.info-footer a{color:#68718c;text-decoration:none}
+.info-footer a:hover{text-decoration:underline}
+.home-footer{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin-top:13px;font:8px "DM Mono",monospace}
+.home-footer a{color:#9292a2;text-decoration:none}
+.home-footer a:hover{text-decoration:underline}
+.game-screen footer nav{display:flex;gap:12px;flex-wrap:wrap}
+.game-screen footer a{color:#9292a2;text-decoration:none}
+.game-screen footer a:hover{text-decoration:underline}
+@media(max-width:600px){.info-page{padding:34px 0 28px}.info-lead{font-size:14px}.info-section{margin:22px 0;padding-bottom:18px}.info-section h2{font-size:17px}.info-section p,.info-section li{font-size:13px}.info-footer{align-items:flex-start;flex-direction:column}.home-footer{gap:10px;margin-top:8px}}

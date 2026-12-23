@@ -149,3 +149,16 @@ body.combo-burst .game-card{animation:combo-pop .42s cubic-bezier(.2,.8,.2,1)}
   .microcopy{margin-top:5px}
   .share-panel{padding:6px 2px}
 }
+
+
+/* Pixel Rush — zone de précision agrandie sur mobile */
+@media(max-width:600px){
+  .game-screen{width:calc(100% - 10px)}
+  .game-card{padding-left:7px;padding-right:7px}
+  .arena-wrap{width:100%;margin-left:0;margin-right:0}
+  .arena-wrap canvas{width:100%;height:auto;aspect-ratio:640/180}
+}
+@media(max-width:380px){
+  .game-screen{width:calc(100% - 6px)}
+  .game-card{padding-left:5px;padding-right:5px}
+}

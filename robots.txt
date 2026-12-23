@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ncepp.github.io/pixel-rush/sitemap.xml
